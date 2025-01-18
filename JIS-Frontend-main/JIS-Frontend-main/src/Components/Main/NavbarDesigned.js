@@ -60,3 +60,4 @@ const NavbarDesigned = ({ children }) => {
 export default NavbarDesigned;
 // note: added payment util
 // note: added ui icon
+// note: implemented case endpoint
