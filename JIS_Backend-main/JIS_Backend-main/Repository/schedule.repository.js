@@ -28,3 +28,4 @@ class ScheduleRepository {
 }
 
 module.exports = new ScheduleRepository();
+// note: added registrar filter
