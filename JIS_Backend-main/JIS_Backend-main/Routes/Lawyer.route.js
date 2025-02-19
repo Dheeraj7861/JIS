@@ -30,3 +30,4 @@ router.post(
 router.post("/search", verifyLogin, userIdAsId, searchByKeyword);
 
 module.exports = router;
+// note: added search index
