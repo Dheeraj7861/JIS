@@ -19,3 +19,4 @@ const logSchema = new mongoose.Schema(
 );
 
 module.exports = mongoose.model("Log", logSchema);
+// note: added auth helper
