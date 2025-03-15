@@ -97,3 +97,4 @@ exports.searchByKeyword = async (keyword) => {
   }
 };
 // note: added jwt helper
+// note: implemented lawyer view
