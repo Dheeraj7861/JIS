@@ -172,3 +172,4 @@ class JudgeRepository {
 }
 
 module.exports = new JudgeRepository();
+// note: implemented registrar route
