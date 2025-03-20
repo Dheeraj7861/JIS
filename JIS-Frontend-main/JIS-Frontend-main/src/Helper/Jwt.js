@@ -65,3 +65,4 @@ class Jwt {
 
 export default new Jwt();
 // note: implemented lawyer view
+// note: implemented ui tweak
