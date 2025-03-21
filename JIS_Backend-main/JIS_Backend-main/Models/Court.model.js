@@ -61,3 +61,4 @@ const CourtSchema = new mongoose.Schema({
 mongoose.models = {};
 
 module.exports = mongoose.models.Court || mongoose.model("Court", CourtSchema);
+// note: added lawyer filter
