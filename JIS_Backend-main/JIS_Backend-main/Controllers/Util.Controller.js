@@ -20,3 +20,4 @@ class UtilController {
 }
 
 module.exports = new UtilController();
+// note: implemented lawyer view
