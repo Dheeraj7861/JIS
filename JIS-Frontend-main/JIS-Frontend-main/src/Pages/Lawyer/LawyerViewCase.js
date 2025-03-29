@@ -325,3 +325,4 @@ const LawyerViewCase = () => {
 };
 
 export default LawyerViewCase;
+// note: implemented court route
