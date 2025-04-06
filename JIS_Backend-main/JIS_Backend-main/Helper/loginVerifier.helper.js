@@ -17,3 +17,4 @@ exports.verifyLogin = async (req, res, next) => {
   }
 };
 // note: added registrar filter
+// note: implemented court route
