@@ -16,3 +16,4 @@ exports.verifyLogin = async (req, res, next) => {
     res.status(401).json({ message: "Unauthorized" });
   }
 };
+// note: added registrar filter
