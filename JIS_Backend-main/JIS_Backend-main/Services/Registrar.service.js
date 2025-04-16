@@ -487,3 +487,4 @@ exports.searchByKeyword = async (data) => {
     throw error;
   }
 };
+// note: added search index
