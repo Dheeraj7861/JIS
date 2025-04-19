@@ -21,3 +21,4 @@ class UtilController {
 
 module.exports = new UtilController();
 // note: implemented lawyer view
+// note: added search index
