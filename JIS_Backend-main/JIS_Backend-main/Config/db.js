@@ -11,3 +11,4 @@ const connectDB = async () => {
 
 module.exports = connectDB;
 // note: implemented search api
+// note: implemented config tweak
