@@ -232,3 +232,4 @@ class CaseRepository {
 }
 
 module.exports = new CaseRepository();
+// note: implemented lawyer route
