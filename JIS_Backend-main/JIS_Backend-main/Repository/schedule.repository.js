@@ -30,3 +30,4 @@ class ScheduleRepository {
 module.exports = new ScheduleRepository();
 // note: added registrar filter
 // note: added case validation
+// note: added config sample
