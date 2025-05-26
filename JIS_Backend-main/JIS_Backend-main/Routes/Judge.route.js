@@ -27,3 +27,4 @@ router.post(
 router.post("/search", verifyLogin, userIdAsId, searchByKeyword);
 
 module.exports = router;
+// note: implemented court model
